@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-clear" viewBox="0 0 24 24" aria-label="Clear sky">
+    <title>Clear sky</title>
+    <circle cx="12" cy="12" r="5" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="12" y1="2" x2="12" y2="4"/>
+      <line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="2" y1="12" x2="4" y2="12"/>
+      <line x1="20" y1="12" x2="22" y2="12"/>
+      <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/>
+      <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/>
+      <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/>
+      <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-mainly-clear" viewBox="0 0 24 24" aria-label="Mainly clear">
+    <title>Mainly clear</title>
+    <circle cx="10" cy="11" r="4" fill="currentColor" opacity="0.85"/>
+    <path d="M16 9a4 4 0 0 1 0 8H8a4 4 0 0 1 0-8" fill="currentColor" opacity="0.5"/>
+  </symbol>
+
+  <symbol id="icon-partly-cloudy" viewBox="0 0 24 24" aria-label="Partly cloudy">
+    <title>Partly cloudy</title>
+    <circle cx="9" cy="10" r="4" fill="currentColor" opacity="0.7"/>
+    <path d="M17 10a4 4 0 0 1 0 8H7a4 4 0 0 1 0-8 4 4 0 0 1 7.46-2.11A4 4 0 0 1 17 10z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-overcast" viewBox="0 0 24 24" aria-label="Overcast">
+    <title>Overcast</title>
+    <path d="M20 17H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 17z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-fog" viewBox="0 0 24 24" aria-label="Fog">
+    <title>Fog</title>
+    <path d="M20 17H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 17z" fill="currentColor" opacity="0.6"/>
+    <g stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.8">
+      <line x1="4" y1="20" x2="20" y2="20"/>
+      <line x1="6" y1="23" x2="18" y2="23"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-drizzle" viewBox="0 0 24 24" aria-label="Drizzle">
+    <title>Drizzle</title>
+    <path d="M20 15H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 15z" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+      <line x1="9" y1="18" x2="8" y2="21"/>
+      <line x1="13" y1="18" x2="12" y2="21"/>
+      <line x1="17" y1="18" x2="16" y2="21"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-rain" viewBox="0 0 24 24" aria-label="Rain">
+    <title>Rain</title>
+    <path d="M20 15H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 15z" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="8" y1="18" x2="6" y2="22"/>
+      <line x1="12" y1="18" x2="10" y2="22"/>
+      <line x1="16" y1="18" x2="14" y2="22"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-showers" viewBox="0 0 24 24" aria-label="Rain showers">
+    <title>Rain showers</title>
+    <path d="M20 14H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 14z" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="7" y1="17" x2="5" y2="22"/>
+      <line x1="11" y1="17" x2="9" y2="22"/>
+      <line x1="15" y1="17" x2="13" y2="22"/>
+      <line x1="19" y1="17" x2="17" y2="22"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-snow" viewBox="0 0 24 24" aria-label="Snow">
+    <title>Snow</title>
+    <path d="M20 15H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 15z" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+      <circle cx="9" cy="20" r="1.2" fill="currentColor" stroke="none"/>
+      <circle cx="13" cy="20" r="1.2" fill="currentColor" stroke="none"/>
+      <circle cx="17" cy="20" r="1.2" fill="currentColor" stroke="none"/>
+      <circle cx="11" cy="23" r="1.2" fill="currentColor" stroke="none"/>
+      <circle cx="15" cy="23" r="1.2" fill="currentColor" stroke="none"/>
+    </g>
+  </symbol>
+
+  <symbol id="icon-thunderstorm" viewBox="0 0 24 24" aria-label="Thunderstorm">
+    <title>Thunderstorm</title>
+    <path d="M20 13H7a5 5 0 1 1 .9-9.9A5.5 5.5 0 1 1 20 13z" fill="currentColor"/>
+    <polyline points="13,13 10,19 14,19 11,24" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </symbol>
+
+  <symbol id="icon-unknown" viewBox="0 0 24 24" aria-label="Unknown weather">
+    <title>Unknown weather</title>
+    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" opacity="0.4"/>
+    <text x="12" y="17" text-anchor="middle" font-size="13" fill="currentColor">?</text>
+  </symbol>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "name": "weather-dashboard",
+  "version": "1.0.0",
+  "description": "Standalone weather dashboard for multiple cities",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:integration": "vitest run --reporter=verbose tests/integration",
+    "test:e2e": "playwright test",
+    "lint": "eslint src tests",
+    "format": "prettier --write src tests public",
+    "format:check": "prettier --check src tests public"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@vitest/coverage-v8": "^1.5.0",
+    "eslint": "^9.1.0",
+    "eslint-config-prettier": "^9.1.0",
+    "jsdom": "^29.0.1",
+    "prettier": "^3.2.5",
+    "vite": "^5.2.0",
+    "vitest": "^1.5.0"
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/layout.css" />
+  </head>
+  <body>
+    <!-- SVG icon sprite — hidden, referenced by cityCard and forecastPanel -->
+    <div aria-hidden="true" style="display: none" id="svg-sprite-container"></div>
+    <script>
+      fetch('/assets/icons/weather-sprite.svg')
+        .then((r) => r.text())
+        .then((svg) => {
+          document.getElementById('svg-sprite-container').innerHTML = svg;
+        });
+    </script>
+
+    <header class="app-header" role="banner">
+      <div class="app-header__inner">
+        <h1 class="app-header__title">Weather Dashboard</h1>
+        <div id="search-region" role="search" aria-label="Search for cities"></div>
+      </div>
+    </header>
+
+    <main id="dashboard" class="dashboard" aria-live="polite" aria-label="Weather cards"></main>
+
+    <footer class="app-footer" role="contentinfo">
+      <p>
+        Weather data provided by
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>
+      </p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
